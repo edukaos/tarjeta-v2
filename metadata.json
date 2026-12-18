@@ -1,0 +1,6 @@
+{
+  "name": "Edu · Quirón 3D — Tarjeta Holograma",
+  "description": "Tarjeta digital interactiva con holograma 3D de Edu González (Quirón 3D): impresión 3D, sublimación, diseños digitales y herramientas maker en Adrogué, Buenos Aires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
